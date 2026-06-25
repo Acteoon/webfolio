@@ -37,19 +37,7 @@ a{
     left: 25%;
 }
 
-#interactiveBg::before {
-    content: "";
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    position: absolute;
-    background-image:  url('../assets/images/sign.jpg');
-    background-size: cover;
-    background-position: 50% 50%;
-    background-repeat: no-repeat ;
-    z-index: -1;
-}
+
 
 #interactiveBg.animated {
     -webkit-animation: filter-animation .05s infinite;
@@ -309,7 +297,7 @@ nav ul li a{
         width: 100vw;
         height: 100vh;
         position: absolute;
-        background-image:  url('../assets/images/sign.jpg');
+        background-image:  url('../assets/images/tyler_the_creator_flower_boy.jpg');
         background-size: cover;
         background-position: 70% 30%;
         background-repeat: no-repeat ;
@@ -333,6 +321,21 @@ nav ul li a{
     }
 }
 
+
+main{
+    width: 100vw;
+    background: red;
+    flex-direction: row;
+    justify-content: center;
+    position: relative;
+    background-color: black;
+    color: #fff;
+    margin-top: 40%;
+}
+
+h1{
+    font-size: 42px;
+}
 /*
 Não esquecer de dar credito
 Photo by Austin Chan on Unsplash
